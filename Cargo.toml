@@ -1,0 +1,21 @@
+[package]
+name = "openclaw-client"
+version = "0.1.0"
+edition = "2021"
+description = "轻量级OpenClaw客户端"
+authors = ["OpenClaw"]
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+clap = { version = "4", features = ["derive"] }
+
+[lib]
+name = "openclaw_client"
+path = "src/lib.rs"
+
+[[bin]]
+name = "openclaw-cli"
+path = "src/main.rs"
